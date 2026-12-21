@@ -15,6 +15,8 @@ Hi everyone! I'm Jini-max. This readme will give you a bit of info about me.
 
 ## My hobbies
 Reading and others
+
+My favorite books ...
 ---
 ![head](head.jpeg)
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
