@@ -1,0 +1,7 @@
+title: 我的 Jekyll 博客
+description: 用 Jekyll 生成的静态站点
+baseurl: "/myblog"                        # 项目站点填仓库名；若是 jini-max.github.io 仓库则留空
+url: "https://jini-max.github.io"
+theme: minima
+plugins:
+  - jekyll-feed
