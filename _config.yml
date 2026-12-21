@@ -1,0 +1,4 @@
+title: 我的 Jekyll 博客
+description: 课堂练习站点
+theme: minima
+baseurl: "/a3"     # 项目站点需要；如果是 用户名.github.io 仓库则留空
